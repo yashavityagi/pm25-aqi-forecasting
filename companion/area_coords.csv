@@ -1,0 +1,124 @@
+state_area,lat,lon,geocode_quality,matched_name
+Andhra Pradesh | Amaravati,16.514,80.516,exact_state_match,Amaravati
+Andhra Pradesh | Rajamahendravaram,17.00517,81.77784,exact_state_match,Rajahmundry
+Andhra Pradesh | Tirupati,13.63551,79.41989,exact_state_match,Tirupati
+Andhra Pradesh | Visakhapatnam,17.68009,83.20161,exact_state_match,Visakhapatnam
+Assam | Guwahati,26.1844,91.7458,exact_state_match,Guwahati
+Bihar | Bhagalpur,25.24446,86.97183,exact_state_match,Bhagalpur
+Bihar | Chhapra,26.40049,85.37209,exact_state_match,Chhapra
+Bihar | Gaya,24.79686,85.00385,exact_state_match,Gaya
+Bihar | Hajipur,25.68544,85.20981,exact_state_match,Hājīpur
+Bihar | Katihar,25.53852,87.57044,exact_state_match,Katihar
+Bihar | Kishanganj,26.10224,87.95534,exact_state_match,Kishanganj
+Bihar | Motihari,27.09833,84.54916,exact_state_match,Motīhāri
+Bihar | Muzaffarpur,26.12259,85.39055,exact_state_match,Muzaffarpur
+Bihar | Patna,25.59408,85.13563,exact_state_match,Patna
+Chandigarh | Chandigarh,30.73629,76.7884,exact_state_match,Chandigarh
+Delhi | Delhi,28.65195,77.23149,exact_state_match,Delhi
+Gujarat | Ahmedabad,23.02579,72.58727,exact_state_match,Ahmedabad
+Gujarat | Ankleshwar,21.63236,72.99001,exact_state_match,Ankleshwar
+Gujarat | Gandhi Nagar,23.2156,72.6369,manual_fix,corrected by hand
+Gujarat | Vatva,22.96,72.65,manual_fix,corrected by hand
+Haryana | Ambala,30.36099,76.79782,exact_state_match,Ambāla
+Haryana | Bahadurgarh,28.69287,76.93555,exact_state_match,Bahadurgarh
+Haryana | Ballabgarh,28.33729,77.32633,exact_state_match,Ballabgarh
+Haryana | Bhiwani,28.79304,76.13968,exact_state_match,Bhiwāni
+Haryana | Charkhi Dadri,28.59166,76.27161,exact_state_match,Charkhi Dādri
+Haryana | Faridabad,28.41124,77.31316,exact_state_match,Faridabad
+Haryana | Gurugram,28.4601,77.02635,exact_state_match,Gurugram
+Haryana | Jind,29.31577,76.31502,exact_state_match,Jīnd
+Haryana | Kaithal,29.80153,76.39959,exact_state_match,Kaithal
+Haryana | Karnal,29.69197,76.98448,exact_state_match,Karnāl
+Haryana | Kurukshetra,29.9657,76.837,exact_state_match,Kurukshetra
+Haryana | Mandikhera,27.89626,76.99163,exact_state_match,Māndikhera
+Haryana | Manesar,28.35311,76.94036,exact_state_match,Mānesar
+Haryana | Narnaul,28.04444,76.10833,exact_state_match,Narnaul
+Haryana | Palwal,28.14469,77.32546,exact_state_match,Palwal
+Haryana | Panchkula,30.69461,76.8504,exact_state_match,Panchkula
+Haryana | Rohtak,28.89447,76.58917,exact_state_match,Rohtak
+Haryana | Sirsa,29.53489,75.02898,exact_state_match,Sirsa
+Haryana | Yamunanagar,30.12796,77.28371,exact_state_match,Yamunanagar
+Himachal Pradesh | Baddi,30.95783,76.79136,exact_state_match,Baddi
+Karnataka | Bagalkot,16.18673,75.69614,exact_state_match,Bagalkot
+Karnataka | Bengaluru,12.97194,77.59369,exact_state_match,Bengaluru
+Karnataka | Chamarajanagar,11.92312,76.93949,exact_state_match,Chamrajnagar
+Karnataka | Chikkaballapur,13.43,77.73,manual_fix,corrected by hand
+Karnataka | Chikkamagaluru,13.32231,75.774,exact_state_match,Chikkamagaluru
+Karnataka | Hubballi,15.34776,75.13378,exact_state_match,Hubballi
+Karnataka | Madikeri,12.42602,75.7382,exact_state_match,Madikeri
+Karnataka | Mangalore,12.84654,74.84056,exact_state_match,Mangalore Tota
+Karnataka | Mysuru,12.29791,76.63925,exact_state_match,Mysuru
+Karnataka | Ramanagara,12.72,77.28,manual_fix,corrected by hand
+Karnataka | Shivamogga,13.93157,75.56791,exact_state_match,Shivamogga
+Karnataka | Vijayapura,16.82442,75.71537,exact_state_match,Bijapur
+Karnataka | Yadgir,16.77007,77.13755,exact_state_match,Yadgir
+Kerala | Thiruvananthapuram,8.4855,76.94924,exact_state_match,Thiruvananthapuram
+Madhya Pradesh | Bhopal,23.25469,77.40289,exact_state_match,Bhopal
+Madhya Pradesh | Dewas,22.96585,76.05526,exact_state_match,Dewas
+Madhya Pradesh | Gwalior,26.22983,78.17337,exact_state_match,Gwalior
+Madhya Pradesh | Indore,22.71792,75.8333,exact_state_match,Indore
+Madhya Pradesh | Jabalpur,23.16697,79.95006,exact_state_match,Jabalpur
+Madhya Pradesh | Katni,23.83776,80.39405,exact_state_match,Murwāra
+Madhya Pradesh | Mandideep,23.08166,77.53328,exact_state_match,Mandideep
+Madhya Pradesh | Pithampur,22.60197,75.69649,exact_state_match,Pithampur
+Madhya Pradesh | Ratlam,23.33033,75.04032,exact_state_match,Ratlām
+Madhya Pradesh | Sagar,23.83877,78.73874,exact_state_match,Saugor
+Madhya Pradesh | Satna,24.57726,80.82719,exact_state_match,Satna
+Madhya Pradesh | Singrauli,24.19973,82.67535,exact_state_match,Singrauli
+Madhya Pradesh | Ujjain,23.18239,75.77643,exact_state_match,Ujjain
+Maharashtra | Aurangabad,19.87757,75.34226,exact_state_match,Aurangabad
+Maharashtra | Chandrapur,19.95076,79.29523,exact_state_match,Chandrapur
+Maharashtra | Kalyan,19.2437,73.13554,exact_state_match,Kalyān
+Maharashtra | Mumbai,19.07283,72.88261,exact_state_match,Mumbai
+Maharashtra | Nagpur,21.14631,79.08491,exact_state_match,Nagpur
+Maharashtra | Nashik,19.99727,73.79096,exact_state_match,Nashik
+Maharashtra | Navi Mumbai,19.03681,73.01582,exact_state_match,Navi Mumbai
+Maharashtra | Solapur,17.67152,75.91044,exact_state_match,Solapur
+Meghalaya | Shillong,25.56892,91.88313,exact_state_match,Shillong
+Mizoram | Aizawl,23.72894,92.71791,exact_state_match,Aizawl
+Puducherry | Puducherry,11.93381,79.82979,exact_state_match,Puducherry
+Punjab | Amritsar,31.62234,74.87534,exact_state_match,Amritsar
+Punjab | Bathinda,30.20747,74.93893,exact_state_match,Bathinda
+Punjab | Jalandhar,31.32556,75.57917,exact_state_match,Jalandhar
+Punjab | Khanna,30.70547,76.22196,exact_state_match,Khanna
+Punjab | Ludhiana,30.91204,75.85379,exact_state_match,Ludhiana
+Punjab | Mandi Gobindgarh,30.67,76.3,manual_fix,corrected by hand
+Punjab | Patiala,30.33625,76.3922,exact_state_match,Patiāla
+Punjab | Rupnagar,30.21013,73.99427,exact_state_match,Rūpnagar
+Rajasthan | Ajmer,26.4521,74.63867,exact_state_match,Ajmer
+Rajasthan | Alwar,27.56246,76.625,exact_state_match,Alwar
+Rajasthan | Bhiwadi,28.21024,76.86056,exact_state_match,Bhiwadi
+Rajasthan | Jaipur,26.91962,75.78781,exact_state_match,Jaipur
+Rajasthan | Jodhpur,26.26841,73.00594,exact_state_match,Jodhpur
+Rajasthan | Kota,25.18254,75.83907,exact_state_match,Kota
+Rajasthan | Pali,25.77276,73.32335,exact_state_match,Pāli
+Rajasthan | Udaipur,24.58584,73.71346,exact_state_match,Udaipur
+Tamil Nadu | Chennai,13.08784,80.27847,exact_state_match,Chennai
+Tamil Nadu | Thoothukudi,8.76735,78.13425,exact_state_match,Thoothukudi
+Telangana | Hyderabad,17.38405,78.45636,exact_state_match,Hyderabad
+Tripura | Agartala,23.83605,91.27939,exact_state_match,Agartala
+Uttar Pradesh | Agra,27.18333,78.01667,exact_state_match,Agra
+Uttar Pradesh | Baghpat,28.94485,77.21865,exact_state_match,Bagpat
+Uttar Pradesh | Bareilly,28.36678,79.43167,exact_state_match,Bareilly
+Uttar Pradesh | Bulandshahr,28.40392,77.85773,exact_state_match,Bulandshahr
+Uttar Pradesh | Firozabad,27.15092,78.39781,exact_state_match,Firozabad
+Uttar Pradesh | Ghaziabad,28.66535,77.43915,exact_state_match,Ghaziabad
+Uttar Pradesh | Gorakhpur,26.76628,83.36889,exact_state_match,Gorakhpur
+Uttar Pradesh | Greater Noida,28.49615,77.53601,exact_state_match,Greater Noida
+Uttar Pradesh | Hapur,28.72985,77.78068,exact_state_match,Hāpur
+Uttar Pradesh | Jhansi,25.45887,78.57994,exact_state_match,Jhānsi
+Uttar Pradesh | Kanpur,26.46523,80.34975,exact_state_match,Kanpur
+Uttar Pradesh | Lucknow,26.83928,80.92313,exact_state_match,Lucknow
+Uttar Pradesh | Meerut,28.98002,77.70636,exact_state_match,Meerut
+Uttar Pradesh | Moradabad,28.83893,78.77684,exact_state_match,Morādābād
+Uttar Pradesh | Muzaffarnagar,29.47091,77.70332,exact_state_match,Muzaffarnagar
+Uttar Pradesh | NOIDA,28.58,77.33,exact_state_match,Noida
+Uttar Pradesh | Prayagraj,25.44478,81.84322,exact_state_match,Prayagraj
+Uttar Pradesh | Varanasi,25.31668,83.01041,exact_state_match,Varanasi
+Uttar Pradesh | Vrindavan,27.58105,77.69662,exact_state_match,Vrindāvan
+West Bengal | Asansol,23.68333,86.98333,exact_state_match,Asansol
+West Bengal | Durgapur,23.51583,87.30801,exact_state_match,Durgapur
+West Bengal | Haldia,22.06046,88.10975,exact_state_match,Haldia
+West Bengal | Howrah,22.57688,88.31857,exact_state_match,Howrah
+West Bengal | Kolkata,22.56263,88.36304,exact_state_match,Kolkata
+West Bengal | Siliguri,26.71004,88.42851,exact_state_match,Siliguri
