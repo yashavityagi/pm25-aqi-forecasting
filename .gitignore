@@ -2,8 +2,6 @@
 *.csv
 !companion/area_coords.csv
 weather_cache*/
-# main AQI notebook is not published
-main/*.ipynb
 .ipynb_checkpoints/
 __pycache__/
 .cdsapirc
